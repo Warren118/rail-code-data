@@ -1,0 +1,20 @@
+{
+  "dataset_id": "mirofish-human-v1-bd334c0d2457",
+  "raters": [
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05"
+  ],
+  "rater_count": 5,
+  "rated_items_union": 48,
+  "items_completed_by_all_raters": 48,
+  "fleiss_kappa_complete_items": 0.568828414914296,
+  "llm_judge_models": [
+    "claude-opus-4-8",
+    "gpt-5.5"
+  ],
+  "llm_unanimous_items": 38,
+  "human_panel_majority_items": 45
+}

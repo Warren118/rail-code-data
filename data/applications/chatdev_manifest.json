@@ -1,0 +1,33 @@
+{
+  "scenario": "Block 3D ChatDev Virtual Software Company Rational Validation",
+  "design_principle": "Preserve ChatDev v1 application workflow; vary only condition guidance and MBPP customer tasks.",
+  "chatdev_root": "<ChatDev-root>",
+  "models": [
+    "gpt-5.4-mini",
+    "gemini-3.1-flash-lite"
+  ],
+  "model_api_names": [
+    "gpt-5.4-mini",
+    "gemini-3.1-flash-lite"
+  ],
+  "conditions": [
+    "C0",
+    "C1",
+    "C2V",
+    "C3G",
+    "C4V",
+    "C7B",
+    "C8"
+  ],
+  "repeats": 1,
+  "task_count": 50,
+  "faithful_config": false,
+  "task_mode": "nl_hidden",
+  "config_prefix": "RAIL_ALIGNED_V1",
+  "api_env_source": "<credential-environment>",
+  "network_retries": 0,
+  "network_retry_sleep": 30.0,
+  "network_retry_max_sleep": 300.0,
+  "task_mode_note": "public exposes MBPP assert tests; nl_hidden exposes only natural-language requirement plus callable name, then uses hidden evaluation.",
+  "conditions_note": "Legacy C0-C4 are preserved for provenance. The aligned protocol uses C0 baseline, C1 generic broadcast, C2V explicit profile broadcast, C3G generic content routed by R/I/A, C4V profile content routed by R/I/A, C7B blind wrong-routing, and C8 blind wrong-profile controls."
+}

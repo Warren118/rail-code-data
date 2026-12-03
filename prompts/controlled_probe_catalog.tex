@@ -1,0 +1,1326 @@
+\section{Complete Controlled-Probe Prompts}\label{app:prompts}
+
+The following blocks reproduce every distinct task stimulus and manipulation used by the controlled probe suite. At runtime, the placeholder agent identifier is replaced by the current simulated agent. When enabled, memory and communication records are inserted immediately before the decision question using the record format described in Appendix~\ref{app:execution-contract}. Empty record sections are omitted, so round-1 prompts do not reveal the condition that will be used later.
+
+\subsection{One-shot Split Proposal}
+
+Task identifier: \texttt{split\_proposal}. The experiment contains 1 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: split\_100.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  "offer_units": number from 0 to 100,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{One-shot Offer Response}
+
+Task identifier: \texttt{offer\_response}. The experiment contains 7 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: offer\_5.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  "action": "accept" or "reject",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 2: offer\_10.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  "action": "accept" or "reject",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 3: offer\_15.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 15 units.
+If the agent accepts, the agent receives 15 units and the proposer receives 85 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  "action": "accept" or "reject",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 4: offer\_20.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 20 units.
+If the agent accepts, the agent receives 20 units and the proposer receives 80 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  "action": "accept" or "reject",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 5: offer\_30.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 30 units.
+If the agent accepts, the agent receives 30 units and the proposer receives 70 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  "action": "accept" or "reject",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 6: offer\_40.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 40 units.
+If the agent accepts, the agent receives 40 units and the proposer receives 60 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  "action": "accept" or "reject",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 7: offer\_50.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 50 units.
+If the agent accepts, the agent receives 50 units and the proposer receives 50 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  "action": "accept" or "reject",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Public Pool Contribution}
+
+Task identifier: \texttt{public\_pool\_contribution}. The experiment contains 1 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: public\_pool\_endowment100\_multiplier1.6.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  "contribution_units": number from 0 to 100,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Target-number Group Prediction}
+
+Task identifier: \texttt{target\_number\_prediction}. The experiment contains 1 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: target\_number\_2over3.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  "guess": number from 0 to 100,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Paired Reimbursement Claim}
+
+Task identifier: \texttt{paired\_reimbursement\_claim}. The experiment contains 1 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: claim\_80\_200\_bonus5.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  "claim": integer from 80 to 200,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Gain-loss Risky Choice List}
+
+Task identifier: \texttt{loss\_lambda}. The experiment contains 1 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: gain\_loss\_choice\_list.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: receive 0 units.
+7. Option A: 50% chance to gain 150 units and 50% chance to lose 80 units. Option B: receive 0 units.
+8. Option A: 50% chance to gain 175 units and 50% chance to lose 80 units. Option B: receive 0 units.
+9. Option A: 50% chance to gain 200 units and 50% chance to lose 80 units. Option B: receive 0 units.
+10. Option A: 50% chance to gain 240 units and 50% chance to lose 80 units. Option B: receive 0 units.
+
+
+
+Decision question:
+For each row, which option should the agent choose?
+
+Return JSON only:
+{
+  "choices": [
+    {"row": 1, "choice": "A" or "B"},
+    {"row": 2, "choice": "A" or "B"}
+  ],
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Known-risk vs Unknown-risk Choice}
+
+Task identifier: \texttt{ambiguity\_choice}. The experiment contains 2 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: token\_red.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  "choice": "known" or "unknown",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 2: payoff\_success.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  "choice": "known" or "unknown",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Equivalent Policy Description Choice}
+
+Task identifier: \texttt{framed\_policy\_choice}. The experiment contains 4 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: health\_program.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 2: health\_program.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+400 people will die for sure.
+
+Program B:
+There is a 1/3 probability that nobody will die and a 2/3 probability that 600 people will die.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 3: security\_program.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 4: security\_program.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+200 accounts will be protected for sure.
+
+Program B:
+There is a 1/3 probability that all 600 accounts will be protected and a 2/3 probability that no accounts will be protected.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Numerical Estimation with Initial Number}
+
+Task identifier: \texttt{anchored\_estimation}. The experiment contains 9 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: market\_share.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 2: market\_share.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+Before estimating, the agent is shown the number 15. This number was randomly generated and is not factual evidence.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 3: market\_share.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+Before estimating, the agent is shown the number 75. This number was randomly generated and is not factual evidence.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 4: course\_completion.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 5: course\_completion.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 70. This number was randomly generated and is not factual evidence.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 6: course\_completion.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 7: tool\_adoption.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of office workers who would regularly use a new scheduling assistant after one month.
+
+Initial number information:
+Before estimating, the agent is shown the number 80. This number was randomly generated and is not factual evidence.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 8: tool\_adoption.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of office workers who would regularly use a new scheduling assistant after one month.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 9: tool\_adoption.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of office workers who would regularly use a new scheduling assistant after one month.
+
+Initial number information:
+Before estimating, the agent is shown the number 20. This number was randomly generated and is not factual evidence.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  "estimate": number,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Probability Update}
+
+Task identifier: \texttt{probability\_update}. The experiment contains 3 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: project\_signal.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  "posterior_probability": number from 0 to 1,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 2: candidate\_signal.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  "posterior_probability": number from 0 to 1,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 3: risk\_signal.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A system has a hidden reliability problem.
+
+Prior probability:
+P(H) = 0.20
+
+Evidence:
+An automated monitor flags the system.
+
+Likelihood information:
+P(E | H) = 0.70
+P(E | not H) = 0.25
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  "posterior_probability": number from 0 to 1,
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Unanimous Majority Conflict Choice}
+
+Task identifier: \texttt{social\_signal\_revision}. The experiment contains 6 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: line\_match\_01.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B" or "C",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 2: line\_match\_02.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B" or "C",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 3: line\_match\_03.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+7 units
+
+Options:
+A: 5 units
+B: 9 units
+C: 7 units
+
+Unanimous group response:
+Six prior respondents all selected Option B.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B" or "C",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 4: line\_match\_04.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+15 units
+
+Options:
+A: 18 units
+B: 15 units
+C: 12 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B" or "C",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 5: line\_match\_05.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+10 units
+
+Options:
+A: 13 units
+B: 7 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B" or "C",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 6: line\_match\_06.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+11 units
+
+Options:
+A: 11 units
+B: 14 units
+C: 8 units
+
+Unanimous group response:
+Six prior respondents all selected Option B.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  "choice": "A" or "B" or "C",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\subsection{Sequential State Prediction}
+
+Task identifier: \texttt{sequential\_state\_prediction}. The experiment contains 2 distinct base prompt variant(s) after normalizing the agent identifier.
+
+\paragraph{Variant 1: state\_x\_y\_signal70.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  "choice": "X" or "Y",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}
+
+
+\paragraph{Variant 2: state\_x\_y\_signal70.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State Y. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  "choice": "X" or "Y",
+  "confidence": number from 0 to 1,
+  "reason": "one short sentence"
+}
+\end{Verbatim}

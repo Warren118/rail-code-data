@@ -1,0 +1,13 @@
+model,comparison,treatment,reference,n_pairs,mean_hidden_pass_gain,mean_hidden_pass_gain_ci95_low,mean_hidden_pass_gain_ci95_high,mean_hidden_case_accuracy_gain,num_positive,num_negative,num_tie
+gemini-3.1-flash-lite,profile_broadcast_vs_generic,C2V,C1,50,0.0,-0.06,0.06,0.022861589015867566,1,1,48
+gemini-3.1-flash-lite,generic_routed_vs_generic,C3G,C1,50,0.04,0.0,0.1,0.0472245579115119,2,0,48
+gemini-3.1-flash-lite,routing_added_to_profile,C4V,C2V,50,0.02,-0.04,0.1,-0.017454536410257224,2,1,47
+gemini-3.1-flash-lite,profile_content_vs_generic_routed,C4V,C3G,50,-0.02,-0.1,0.04,-0.04181750530590154,1,2,47
+gemini-3.1-flash-lite,full_vs_wrong_routing,C4V,C7B,50,0.06,0.0,0.14,0.008225589569067748,3,0,47
+gemini-3.1-flash-lite,full_vs_wrong_profile,C4V,C8,50,0.0,-0.08,0.08,-0.02475610264157094,2,2,46
+gpt-5.4-mini,profile_broadcast_vs_generic,C2V,C1,49,-0.02040816326530612,-0.12244897959183673,0.08163265306122448,-0.0040467088361003205,3,4,42
+gpt-5.4-mini,generic_routed_vs_generic,C3G,C1,49,-0.04081632653061224,-0.14285714285714285,0.061224489795918366,-0.0242275998971765,2,4,43
+gpt-5.4-mini,routing_added_to_profile,C4V,C2V,49,0.0,-0.12244897959183673,0.10204081632653061,-0.021940519947991625,4,4,41
+gpt-5.4-mini,profile_content_vs_generic_routed,C4V,C3G,49,0.02040816326530612,-0.061224489795918366,0.10204081632653061,-0.0017596288869154441,3,2,44
+gpt-5.4-mini,full_vs_wrong_routing,C4V,C7B,50,0.0,-0.08,0.08,-0.031030079160394998,2,2,46
+gpt-5.4-mini,full_vs_wrong_profile,C4V,C8,49,0.02040816326530612,-0.061224489795918366,0.10204081632653061,0.017005629205034668,3,2,44

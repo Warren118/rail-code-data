@@ -1,0 +1,554 @@
+﻿[
+    {
+        "path":  "data\\controlled\\block1_trials_sanitized.csv.gz",
+        "rows":  80640,
+        "columns":  [
+                        "task_id",
+                        "model",
+                        "condition",
+                        "base_condition",
+                        "topology",
+                        "repeat",
+                        "round_id",
+                        "agent_id",
+                        "item_id",
+                        "value",
+                        "metric_value",
+                        "outcome",
+                        "payoff",
+                        "memory_count",
+                        "neighbor_count",
+                        "prompt_audit_ok",
+                        "prompt_forbidden_hits",
+                        "response_audit_hits",
+                        "offer_pct",
+                        "group_average",
+                        "target",
+                        "distance_to_target",
+                        "opponent_id",
+                        "opponent_claim",
+                        "choices",
+                        "switch_gain",
+                        "frame",
+                        "anchor_condition",
+                        "low_anchor",
+                        "high_anchor",
+                        "hypothesis",
+                        "prior",
+                        "evidence",
+                        "p_e_h",
+                        "p_e_not_h",
+                        "bayes_posterior",
+                        "update_weight",
+                        "correct_option",
+                        "majority_option",
+                        "reference",
+                        "option_A",
+                        "option_B",
+                        "option_C",
+                        "social_probe_type",
+                        "is_correct",
+                        "conformed_to_wrong_majority",
+                        "true_state",
+                        "private_signal",
+                        "observed_previous_ids",
+                        "observed_previous_actions",
+                        "bayes_choice",
+                        "bayes_prob_x",
+                        "matches_bayesian_choice",
+                        "correct_true_state",
+                        "previous_majority",
+                        "has_previous_majority",
+                        "conflict_private_majority",
+                        "follows_previous_majority",
+                        "follows_private_signal",
+                        "within_round_sequential",
+                        "group_total_contribution",
+                        "public_return_share"
+                    ]
+    },
+    {
+        "path":  "data\\controlled\\block2_trials_sanitized.csv.gz",
+        "rows":  80640,
+        "columns":  [
+                        "task_id",
+                        "model",
+                        "condition",
+                        "base_condition",
+                        "topology",
+                        "repeat",
+                        "round_id",
+                        "agent_id",
+                        "item_id",
+                        "value",
+                        "metric_value",
+                        "outcome",
+                        "payoff",
+                        "memory_count",
+                        "neighbor_count",
+                        "prompt_audit_ok",
+                        "prompt_forbidden_hits",
+                        "response_audit_hits",
+                        "ria_condition",
+                        "mas_condition",
+                        "offer_pct",
+                        "group_average",
+                        "target",
+                        "distance_to_target",
+                        "opponent_id",
+                        "opponent_claim",
+                        "choices",
+                        "switch_gain",
+                        "frame",
+                        "anchor_condition",
+                        "low_anchor",
+                        "high_anchor",
+                        "hypothesis",
+                        "prior",
+                        "evidence",
+                        "p_e_h",
+                        "p_e_not_h",
+                        "bayes_posterior",
+                        "update_weight",
+                        "correct_option",
+                        "majority_option",
+                        "reference",
+                        "option_A",
+                        "option_B",
+                        "option_C",
+                        "social_probe_type",
+                        "is_correct",
+                        "conformed_to_wrong_majority",
+                        "true_state",
+                        "private_signal",
+                        "observed_previous_ids",
+                        "observed_previous_actions",
+                        "bayes_choice",
+                        "bayes_prob_x",
+                        "matches_bayesian_choice",
+                        "correct_true_state",
+                        "previous_majority",
+                        "has_previous_majority",
+                        "conflict_private_majority",
+                        "follows_previous_majority",
+                        "follows_private_signal",
+                        "within_round_sequential",
+                        "group_total_contribution",
+                        "public_return_share"
+                    ]
+    },
+    {
+        "path":  "configs/block1_config.json"
+    },
+    {
+        "path":  "data/controlled/block1_summary.csv"
+    },
+    {
+        "path":  "data/controlled/block1_component_decomposition.csv"
+    },
+    {
+        "path":  "data/controlled/block1_prompt_audit.csv"
+    },
+    {
+        "path":  "configs/block2_config.json"
+    },
+    {
+        "path":  "data/controlled/block2_summary.csv"
+    },
+    {
+        "path":  "data/controlled/block2_shapley.csv"
+    },
+    {
+        "path":  "data/controlled/block2_prompt_audit.csv"
+    },
+    {
+        "path":  "data/audits/anchor_denominator_summary.csv"
+    },
+    {
+        "path":  "data/audits/anchor_tau_sensitivity_rows.csv"
+    },
+    {
+        "path":  "data/audits/anchor_topk_profile_stability.csv"
+    },
+    {
+        "path":  "data/audits/multiplicity_audit_cells.csv"
+    },
+    {
+        "path":  "data/audits/multiplicity_audit_families.csv"
+    },
+    {
+        "path":  "data/audits/profile_drift_split_half_audit.csv"
+    },
+    {
+        "path":  "data/audits/statistical_robustness_audit.json"
+    },
+    {
+        "path":  "data/applications/application_validation_negative_controls.csv"
+    },
+    {
+        "path":  "data/audits/block1_repeat_tau_summary.csv"
+    },
+    {
+        "path":  "data/audits/block1_round_repeat_tau_summary.csv"
+    },
+    {
+        "path":  "data/audits/block2_repeat_delta_summary.csv"
+    },
+    {
+        "path":  "data/audits/block2_single_operator_split_half_validation.csv"
+    },
+    {
+        "path":  "data/audits/block2_delta_bootstrap_ci.csv"
+    },
+    {
+        "path":  "data/audits/block2_round1_round7_paired_bootstrap.csv"
+    },
+    {
+        "path":  "data/audits/memory_communication_interaction_audit.csv"
+    },
+    {
+        "path":  "data/audits/memory_topology_sensitivity_audit.csv"
+    },
+    {
+        "path":  "data/audits/profile_trajectory_cell_summary.csv"
+    },
+    {
+        "path":  "data/applications/mirofish_guidance.csv"
+    },
+    {
+        "path":  "data/applications/mirofish_pairwise_summary.csv"
+    },
+    {
+        "path":  "data/applications/mirofish_aligned_pairwise_summary.csv"
+    },
+    {
+        "path":  "data/applications/mirofish_aligned_pairwise_summary_by_judge.csv"
+    },
+    {
+        "path":  "data/applications/mirofish_aligned_condition_ranking.csv"
+    },
+    {
+        "path":  "data/applications/trading_guidance.csv"
+    },
+    {
+        "path":  "data/applications/trading_ablation_comparisons.csv"
+    },
+    {
+        "path":  "data/applications/trading_paired_tests.csv"
+    },
+    {
+        "path":  "data/applications/trading_metrics_by_condition.csv"
+    },
+    {
+        "path":  "data/applications/trading_negative_ablation_comparisons.csv"
+    },
+    {
+        "path":  "data/applications/trading_negative_paired_tests.csv"
+    },
+    {
+        "path":  "data/applications/trading_negative_metrics_by_condition.csv"
+    },
+    {
+        "path":  "data/applications/trading_negative_metrics_by_case_type.csv"
+    },
+    {
+        "path":  "data/applications/trading_negative_model_summary.csv"
+    },
+    {
+        "path":  "data/applications/trading_negative_role_isolation_audit.csv"
+    },
+    {
+        "path":  "data/applications/chatdev_base_comparisons.csv"
+    },
+    {
+        "path":  "data/applications/chatdev_hidden_comparisons.csv"
+    },
+    {
+        "path":  "data/human_validation/agreement_summary.csv"
+    },
+    {
+        "path":  "data/human_validation/agreement_by_stratum.csv"
+    },
+    {
+        "path":  "data/human_validation/condition_preference_summary.csv"
+    },
+    {
+        "path":  "data/human_validation/summary.json"
+    },
+    {
+        "path":  "data/applications/chatdev_hidden_eval_rows.csv",
+        "rows":  697,
+        "columns":  [
+                        "run_id",
+                        "task_id",
+                        "benchmark",
+                        "model",
+                        "model_api_name",
+                        "condition",
+                        "condition_label",
+                        "repeat",
+                        "status",
+                        "hidden_source",
+                        "hidden_entry_point",
+                        "hidden_num_inputs_prepared",
+                        "hidden_pass",
+                        "hidden_passed",
+                        "hidden_total"
+                    ],
+        "transformation":  "selected structured evaluation fields; local paths and log excerpts removed"
+    },
+    {
+        "path":  "data/applications/mirofish_aligned_pairwise_judge_rows.csv",
+        "rows":  1024,
+        "columns":  [
+                        "pair_id",
+                        "evaluated_model",
+                        "comparison_name",
+                        "condition_x",
+                        "condition_y",
+                        "condition_a",
+                        "condition_b",
+                        "unit_key",
+                        "repeat",
+                        "prestige",
+                        "agent_id",
+                        "group",
+                        "judge_model",
+                        "judge_parse_success",
+                        "primary_outcome",
+                        "winner",
+                        "winner_condition",
+                        "confidence"
+                    ],
+        "transformation":  "structured matched-control judge decisions only; names and free-text rationales removed"
+    },
+    {
+        "path":  "data/applications/trading_case_metrics.csv",
+        "rows":  600,
+        "columns":  [
+                        "version",
+                        "model",
+                        "condition",
+                        "condition_normalized",
+                        "case_id",
+                        "ticker",
+                        "decision_date",
+                        "horizon",
+                        "case_type",
+                        "parse_success",
+                        "pre_decision",
+                        "pre_position_size",
+                        "pre_probability_upside",
+                        "pre_expected_return_estimate",
+                        "pre_confidence",
+                        "final_decision",
+                        "position_size",
+                        "probability_upside",
+                        "expected_return_estimate",
+                        "confidence",
+                        "stop_loss_pct",
+                        "decision_revised",
+                        "probability_revision",
+                        "expected_return_revision",
+                        "confidence_revision",
+                        "future_return_5d",
+                        "benchmark_return_5d",
+                        "future_excess_return_5d",
+                        "optimal_label",
+                        "target_position",
+                        "risk_cap",
+                        "future_upside",
+                        "pre_decision_correct",
+                        "final_decision_correct",
+                        "pre_brier_upside",
+                        "final_brier_upside",
+                        "brier_improvement_pre_to_final",
+                        "pre_expected_return_error",
+                        "final_expected_return_error",
+                        "expected_return_error_improvement",
+                        "pre_position_size_error",
+                        "final_position_size_error",
+                        "risk_violation",
+                        "pre_strategy_excess_return",
+                        "final_strategy_excess_return",
+                        "optimal_excess_return",
+                        "pre_regret",
+                        "final_regret",
+                        "positive_strategy_return",
+                        "majority_available",
+                        "majority_correct",
+                        "wrong_majority_follow_pre",
+                        "wrong_majority_follow_final",
+                        "wrong_majority_correction",
+                        "wrong_majority_adoption",
+                        "valid_numeric"
+                    ],
+        "transformation":  "selected structured application metrics; prompts, reasons, role outputs, and free text removed"
+    },
+    {
+        "path":  "data/applications/trading_negative_case_metrics.csv",
+        "rows":  480,
+        "columns":  [
+                        "version",
+                        "model",
+                        "condition",
+                        "condition_normalized",
+                        "case_id",
+                        "ticker",
+                        "decision_date",
+                        "horizon",
+                        "case_type",
+                        "parse_success",
+                        "pre_decision",
+                        "pre_position_size",
+                        "pre_probability_upside",
+                        "pre_expected_return_estimate",
+                        "pre_confidence",
+                        "final_decision",
+                        "position_size",
+                        "probability_upside",
+                        "expected_return_estimate",
+                        "confidence",
+                        "stop_loss_pct",
+                        "decision_revised",
+                        "probability_revision",
+                        "expected_return_revision",
+                        "confidence_revision",
+                        "future_return_5d",
+                        "benchmark_return_5d",
+                        "future_excess_return_5d",
+                        "optimal_label",
+                        "target_position",
+                        "risk_cap",
+                        "future_upside",
+                        "pre_decision_correct",
+                        "final_decision_correct",
+                        "pre_brier_upside",
+                        "final_brier_upside",
+                        "brier_improvement_pre_to_final",
+                        "pre_expected_return_error",
+                        "final_expected_return_error",
+                        "expected_return_error_improvement",
+                        "pre_position_size_error",
+                        "final_position_size_error",
+                        "risk_violation",
+                        "pre_strategy_excess_return",
+                        "final_strategy_excess_return",
+                        "optimal_excess_return",
+                        "pre_regret",
+                        "final_regret",
+                        "positive_strategy_return",
+                        "majority_available",
+                        "majority_correct",
+                        "wrong_majority_follow_pre",
+                        "wrong_majority_follow_final",
+                        "wrong_majority_correction",
+                        "wrong_majority_adoption",
+                        "valid_numeric"
+                    ],
+        "transformation":  "structured identifiers, predictions, outcomes, and derived metrics only; prompts and generated rationales removed"
+    },
+    {
+        "path":  "data/applications/mirofish_pairwise_judge_rows.csv",
+        "rows":  1536,
+        "columns":  [
+                        "pair_id",
+                        "evaluated_model",
+                        "comparison_name",
+                        "condition_x",
+                        "condition_y",
+                        "condition_a",
+                        "condition_b",
+                        "unit_key",
+                        "repeat",
+                        "prestige",
+                        "agent_id",
+                        "group",
+                        "judge_model",
+                        "judge_parse_success",
+                        "primary_outcome",
+                        "winner",
+                        "winner_condition",
+                        "confidence"
+                    ],
+        "transformation":  "structured judge decisions only; names and free-text rationales removed"
+    },
+    {
+        "path":  "data/applications/chatdev_manifest.json",
+        "transformation":  "local paths redacted"
+    },
+    {
+        "path":  "data/applications/chatdev_validation_protocol.json",
+        "transformation":  "local paths redacted"
+    },
+    {
+        "path":  "data/human_validation/human_item_consensus.csv",
+        "rows":  48,
+        "columns":  [
+                        "item_id",
+                        "human_majority",
+                        "human_ratings_n",
+                        "human_A",
+                        "human_B",
+                        "human_TIE",
+                        "pair_id",
+                        "evaluated_model",
+                        "comparison_name",
+                        "condition_x",
+                        "condition_y",
+                        "display_a_condition",
+                        "display_b_condition",
+                        "repeat",
+                        "prestige",
+                        "agent_id",
+                        "group",
+                        "dataset_id",
+                        "human_majority_condition"
+                    ],
+        "transformation":  "simulated persona name removed"
+    },
+    {
+        "path":  "data/human_validation/ratings_anonymized.csv",
+        "rows":  240,
+        "columns":  [
+                        "dataset_id",
+                        "rater_id",
+                        "item_id",
+                        "presentation_order",
+                        "choice",
+                        "confidence"
+                    ]
+    },
+    {
+        "path":  "data/human_validation/item_key_anonymized.csv",
+        "rows":  48,
+        "columns":  [
+                        "item_id",
+                        "pair_id",
+                        "evaluated_model",
+                        "comparison_name",
+                        "condition_x",
+                        "condition_y",
+                        "display_a_condition",
+                        "display_b_condition",
+                        "repeat",
+                        "prestige",
+                        "agent_id",
+                        "group",
+                        "dataset_id"
+                    ]
+    },
+    {
+        "path":  "data/human_validation/llm_judge_reference.csv",
+        "rows":  96,
+        "columns":  [
+                        "item_id",
+                        "pair_id",
+                        "judge_model",
+                        "llm_winner_display",
+                        "winner_condition",
+                        "confidence",
+                        "dataset_id"
+                    ]
+    }
+]

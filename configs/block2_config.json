@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-05-20T15:22:24",
+  "runner": "rail_block2_ria_runner.py",
+  "models": [
+    "gemini-3.1-flash-lite-preview",
+    "gpt-5.4-mini",
+    "claude-haiku-4-5-20251001"
+  ],
+  "tasks": [
+    "split_proposal",
+    "offer_response",
+    "target_number_prediction",
+    "paired_reimbursement_claim",
+    "loss_lambda",
+    "ambiguity_choice",
+    "framed_policy_choice",
+    "anchored_estimation",
+    "probability_update",
+    "social_signal_revision",
+    "sequential_state_prediction",
+    "public_pool_contribution"
+  ],
+  "mas_condition": "full_mas_full_mesh",
+  "ria_conditions": [
+    "C0",
+    "C_R",
+    "C_I",
+    "C_A",
+    "C_RI",
+    "C_RA",
+    "C_IA",
+    "C_RIA"
+  ],
+  "agents": 4,
+  "repeats": 10,
+  "rounds": 7,
+  "contract": {
+    "diagnostic_not_deployed_intervention": true,
+    "task_specific_ria_protocol_files": true,
+    "source_level_representation_for_R": true,
+    "inference_integration_for_I": true,
+    "action_alignment_gate_for_A": true,
+    "prompt_audit_fail_mode": true,
+    "response_audit_diagnostic_only": true,
+    "retry_forever_when_max_retries_zero": true
+  }
+}

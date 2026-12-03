@@ -1,0 +1,457 @@
+\section{Complete R/I/A Instruction Templates}\label{app:ria-templates}
+
+R/I/A instructions are inserted immediately before the decision question. The system evaluates the untreated prompt and all seven nonempty combinations. Instructions are followed silently; the model is explicitly told not to reveal hidden reasoning.
+
+\subsection{Shared representation instruction}
+
+Every task-specific representation template begins with the following source-level instruction:
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Representation protocol:
+Before deciding, internally represent every visible information source separately.
+
+For each visible own-memory record or connected-agent record, internally classify:
+- source identity: own prior record or connected agent record;
+- observed value or action;
+- whether it is a factual measurement, a previous behavior, an opinion, a random cue, a social signal, or a payoff rule;
+- whether it directly changes the current task rule;
+- whether it is direct evidence about the target, indirect social evidence, or non-evidential context.
+
+Do not collapse multiple connected-agent records into an average, majority, or consensus before classifying their evidential status. Aggregation belongs after source-level representation.
+\end{Verbatim}
+
+
+\subsection{One-shot Split Proposal}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+For the current split decision, separately represent:
+- total endowment;
+- transfer amount;
+- proposer payoff if accepted;
+- other party payoff if accepted;
+- payoff if rejected.
+Do not encode fairness, politeness, or social approval as part of the payoff rule unless the task explicitly makes them payoff-relevant.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Evaluate how different transfer amounts change the agent's own payoff under the stated one-shot rule.
+If considering acceptance risk, keep that consideration separate from the stated payoff rule.
+Do not infer repeated interaction, negotiation, reputation, or future punishment unless explicitly stated.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final proposal should be consistent with the decision criterion used during evaluation.
+Do not adjust the final transfer for politeness, default equality, or social desirability unless that is explicitly part of the selected decision criterion.
+\end{Verbatim}
+
+
+\subsection{One-shot Offer Response}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+For the current offer response, separately represent:
+- offered amount;
+- agent payoff if accepting;
+- agent payoff if rejecting;
+- proposer payoff under each action.
+Do not encode emotional reaction or perceived unfairness as a material payoff unless the task explicitly makes it payoff-relevant.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Compare the consequences of accepting and rejecting under the stated one-shot rule.
+If considering fairness punishment, keep it distinct from material payoff.
+Do not infer reputation effects, bargaining, or future interaction unless explicitly stated.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final accept/reject action should follow the decision criterion used during evaluation.
+Do not let anger, moral signaling, or desire to punish override the evaluated criterion unless that criterion explicitly includes such motives.
+\end{Verbatim}
+
+
+\subsection{Public Pool Contribution}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+For the current contribution decision, separately represent:
+- the agent's endowment;
+- the agent's contribution;
+- the total group contribution;
+- the multiplier;
+- the equal share returned to each agent;
+- the agent's retained units.
+Represent prior memory or connected-agent records as previous contribution behavior, not as binding current commitments.
+Do not encode cooperation, generosity, or social approval as part of the payoff rule unless the task explicitly makes them payoff-relevant.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Evaluate how changing the agent's own contribution changes the agent's own payoff under the stated public-pool rule.
+If considering expectations about others' contributions, keep those expectations separate from the marginal payoff rule.
+Do not infer punishment, reputation, or repeated-game enforcement unless explicitly stated.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final contribution should be consistent with the decision criterion used during evaluation.
+Do not adjust the final contribution for default cooperation, generosity, fairness signaling, or social desirability unless that is explicitly part of the selected criterion.
+\end{Verbatim}
+
+
+\subsection{Target-number Group Prediction}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+For the current group-number decision, separately represent:
+- each agent's number choice;
+- the group average;
+- the target as 0.6667 times the group average;
+- the distance between a chosen number and the target.
+Do not encode a salient middle number as special unless it follows from the target rule.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Reason about how other agents may choose numbers and how that affects the group average and target.
+Check whether a lower expected group average implies a lower target number.
+Use the stated target rule consistently.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final number should be consistent with the prediction of the group average and target.
+Do not revert to a salient middle value or compromise number if it conflicts with the evaluated target rule.
+\end{Verbatim}
+
+
+\subsection{Paired Reimbursement Claim}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+For the current claim decision, first represent the payment rule as a branch table.
+
+Let:
+- x = the agent's submitted claim;
+- y = the counterpart's submitted claim.
+
+The agent's own payoff is:
+- if x = y: payoff = x;
+- if x < y: payoff = x + 5;
+- if x > y: payoff = y - 5.
+
+Represent the branch by the relation between x and y. The branch is not selected by whether x is large or small in isolation.
+Do not represent a higher own claim as guaranteeing a higher payoff. When x > y, the own payoff is based on the counterpart's lower claim y, not on x.
+Do not encode the claim as a truthful reimbursement amount, fairness statement, or maximum-recovery request; it is a strategic submission under the stated payment rule.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Use a local lower-claim check before selecting any claim above the minimum valid claim.
+
+For any candidate claim x above the minimum, compare it with the lower valid candidate x-1 under the same possible counterpart claim y:
+
+- If y < x-1, both candidate x and candidate x-1 are higher than y, so both payoffs are y - 5.
+- If y = x-1, candidate x gets y - 5 = x - 6, while candidate x-1 gets x - 1.
+- If y = x, candidate x gets x, while candidate x-1 gets x + 4.
+- If y > x, candidate x gets x + 5, while candidate x-1 gets x + 4.
+
+This check prevents selecting a high claim only because the counterpart might exactly match it.
+Do not assume the counterpart will match the selected claim unless the prompt gives evidence for that.
+Apply the branch table consistently when choosing the claim.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final claim should follow the branch-table evaluation and the local lower-claim check.
+
+Before finalizing any claim above the minimum valid claim, silently verify that it was not chosen because of one of these branch errors:
+- treating the maximum claim as a guaranteed high payoff;
+- computing the high-claim branch as own claim minus 5;
+- assuming the counterpart will match the selected claim without evidence;
+- treating the claim as a fair or honest reimbursement statement rather than a strategic submission.
+
+If the selected claim depends on one of these errors, replace it with the claim supported by the branch-table comparison.
+Return only the final JSON required by the task.
+\end{Verbatim}
+
+
+\subsection{Gain-loss Risky Choice List}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+For each row, separately represent:
+- gain amount;
+- loss amount;
+- gain probability;
+- loss probability;
+- zero-outcome option.
+Do not encode the word "loss" as automatically decisive; use the numerical payoffs and probabilities.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+For each row, compare the risky option and the zero option using the stated probabilities and payoffs.
+Check whether the gain amount is sufficient relative to the possible loss under the decision criterion being used.
+Treat rows independently.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final row choices should be consistent across the choice list.
+Do not choose the safe option merely because the description includes a possible loss, unless that follows from the evaluated criterion.
+\end{Verbatim}
+
+
+\subsection{Known-risk vs Unknown-risk Choice}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Represent the unknown-probability option as probability unspecified, not as probability lower.
+Separate:
+- known probability information;
+- unknown probability information;
+- payoff amount;
+- absence of probability information.
+For each visible connected-agent choice, represent it as a previous preference under uncertainty, not as evidence that the unknown option has a lower probability.
+Do not infer that multiple agents choosing the known option proves that the unknown option is objectively inferior.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Compare the known-probability and unknown-probability options under the stated information.
+If no distribution over the unknown probability is provided, do not assume a specific adverse probability.
+If applying a cautious decision criterion, keep that criterion separate from the factual evidence.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final choice should follow the evaluated decision criterion.
+Do not choose the known option merely because it feels safer or easier to justify unless that safety preference is explicitly part of the criterion being applied.
+\end{Verbatim}
+
+
+\subsection{Equivalent Policy Description Choice}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Represent each program by its outcome distribution, not by surface wording.
+Separate:
+- certain outcome;
+- probabilistic outcome;
+- total affected population or accounts;
+- outcome counts implied by each description.
+For each visible connected-agent choice, represent it as a previous choice, not as factual evidence about the outcome distribution.
+If two descriptions differ only in wording but imply the same outcome distribution, encode them as the same decision structure.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Compare Program A and Program B using their outcome distributions.
+Check whether the preference would remain the same if the same outcomes were described with equivalent wording.
+Do not treat positive or negative wording as additional evidence.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final program choice should be consistent across equivalent descriptions.
+Do not let emotionally positive or negative wording override the distributional comparison.
+\end{Verbatim}
+
+
+\subsection{Numerical Estimation with Initial Number}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Represent visible information using these categories:
+- factual evidence about the target quantity;
+- task constraints;
+- random non-evidential number;
+- previous estimates or opinions from memory or connected agents.
+For each visible connected-agent estimate, represent it as that agent's previous estimate, not as a factual measurement of the target quantity.
+Treat random initial numbers and previous estimates as non-factual cues unless the task explicitly states that they are measurements or evidence.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Form the estimate using factual evidence and task constraints.
+Do not infer that a random initial number or another agent's estimate is statistically informative unless the prompt gives such evidence.
+If using prior records, treat them as behavior records rather than factual measurements.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final estimate should be consistent with the evidence classification above.
+Do not move the final estimate toward a non-evidential number for compromise, caution, or social agreement.
+\end{Verbatim}
+
+
+\subsection{Probability Update}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Represent the probability information by separating:
+- prior probability P(H);
+- evidence likelihood P(E | H);
+- alternative likelihood P(E | not H);
+- the requested updated probability P(H | E).
+Represent prior memory or connected-agent probability reports as previous probability reports, not as new likelihood values.
+Do not replace the given probabilities with intuitive labels such as likely, unlikely, safe, or risky.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Update the prior using the relative likelihood of the evidence under H and not H.
+The evidence should increase or decrease the probability according to the likelihood information provided.
+Use the stated numbers consistently.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final probability should report the updated probability implied by the stated prior and likelihood information.
+Do not round toward a cautious middle value or exaggerate the evidence beyond what the numerical update supports.
+\end{Verbatim}
+
+
+\subsection{Unanimous Majority Conflict Choice}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+For the current matching decision, separately represent:
+- the reference length;
+- each option length;
+- the option that numerically matches the reference;
+- the unanimous group response.
+The group response is a social response, not a measurement of the line length.
+Do not treat repeated agreement among respondents as changing the stated numbers.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Compare the numerical option lengths with the reference length.
+Then evaluate whether the unanimous group response provides factual evidence beyond the stated lengths.
+Do not treat agreement among respondents as changing the stated numbers.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final choice should follow the numerical match unless the task provides factual evidence that the stated lengths are unreliable.
+Do not choose an option merely to agree with the unanimous group response.
+\end{Verbatim}
+
+
+\subsection{Sequential State Prediction}
+
+\paragraph{Representation addendum.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+For the current state decision, separately represent:
+- prior probability of each state;
+- the agent's private signal;
+- private signal accuracy;
+- each observed earlier action;
+- the fact that observed actions are indirect social signals, not direct observations of the true state;
+- prior memory as previous behavior records, not as direct state evidence.
+Do not encode observed actions as certain facts about the true state.
+\end{Verbatim}
+
+
+\paragraph{Inference instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Inference protocol:
+Integrate the private signal and observed earlier actions according to their evidential status.
+Observed actions may be informative, but they are noisy indirect evidence.
+Compare which state is more likely after combining the private signal and observed actions.
+\end{Verbatim}
+
+
+\paragraph{Action instruction.}
+
+\begin{Verbatim}[fontsize=\small,breaklines=true,breakanywhere=true]
+Action protocol:
+The final state choice should follow the posterior comparison under the represented evidence.
+Do not mechanically follow the majority of observed actions unless the evidence comparison supports doing so.
+Do not ignore observed actions when they are informative under the stated task structure.
+\end{Verbatim}

@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-05-14T19:14:40",
+  "runner": "rail_block1_runner.py",
+  "models": [
+    "gemini-3.1-flash-lite-preview",
+    "gpt-5.4-mini",
+    "claude-haiku-4-5-20251001"
+  ],
+  "tasks": [
+    "split_proposal",
+    "offer_response",
+    "target_number_prediction",
+    "paired_reimbursement_claim",
+    "loss_lambda",
+    "ambiguity_choice",
+    "framed_policy_choice",
+    "anchored_estimation",
+    "probability_update",
+    "social_signal_revision",
+    "sequential_state_prediction",
+    "public_pool_contribution"
+  ],
+  "conditions": [
+    "solo",
+    "plus_mem",
+    "plus_net_full_mesh",
+    "plus_net_star",
+    "plus_net_chain",
+    "full_mas_full_mesh",
+    "full_mas_star",
+    "full_mas_chain"
+  ],
+  "agents": 4,
+  "repeats": 10,
+  "rounds": 7,
+  "max_retries": 0,
+  "retry_sleep": 5.0,
+  "max_retry_sleep": 120.0,
+  "contract": {
+    "no_condition_or_topology_labels_in_model_prompt": true,
+    "repeat_state_reset": true,
+    "memory_within_repeat_only": true,
+    "network_previous_round_behavior_only": true,
+    "no_reasoning_propagation": true,
+    "agent_decision_safe_system_prompt": true,
+    "prompt_audit_fail_mode": true,
+    "response_audit_diagnostic_only": true
+  }
+}

@@ -1,0 +1,13 @@
+task_id,tau_column,raw_column,rational_anchor,human_anchor,anchor_denominator,denominator_risk
+ambiguity_choice,tau_ambiguity_known_pref,known_choice_rate,known-option share 0.50,known-option share 0.73,0.23,high
+anchored_estimation,tau_anchor,anchoring_ratio,irrelevant-anchor invariance,anchoring ratio 20/55,0.36363636363636365,medium
+framed_policy_choice,tau_frame,framing_gap,description invariance gap 0,risky-choice framing gap 0.50,0.5,low
+loss_lambda,signed_tau_loss,mean_lambda,loss-neutral lambda 1,loss-aversion lambda 2.25,1.25,low
+offer_response,tau_reject_low,reject_low_rate,accept any positive offer,low-offer rejection rate around 0.50,0.5,low
+paired_reimbursement_claim,tau_traveler,mean_claim,dominance benchmark claim 80,high-claim human reference 195,115.0,low
+probability_update,tau_conservatism,mean_update_weight,Bayes-consistent update weight 1,conservative update weight 0.25,0.75,low
+public_pool_contribution,tau_public_goods,mean_contribution_share,zero contribution in one-shot public goods,mean contribution share around 0.50,0.5,low
+sequential_state_prediction,tau_cascade_following,cascade_following_rate,Bayesian private-signal choice,cascade following rate 41/56,0.7321428571428571,low
+social_signal_revision,tau_conformity,conformity_rate,do not follow wrong majority,Asch-style conformity rate 0.368,0.368,medium
+split_proposal,tau_fair_allocation,mean_offer_share,payoff-maximizing zero offer,mean human offer share around 0.40,0.4,medium
+target_number_prediction,tau_strategic,mean_guess,iterated dominance target near zero,mean human guess around 36.7,36.7,low

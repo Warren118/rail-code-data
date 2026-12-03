@@ -1,0 +1,5155 @@
+task_id,condition,stage,ok,forbidden_hits,n_chars,prompt_preview
+split_proposal,solo,round1_empty,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,solo,with_allowed_records,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,plus_mem,round1_empty,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,plus_mem,with_allowed_records,True,[],1175,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+Agent's own prior records:
+- A0: value=40, outcome=proposal.
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from"
+split_proposal,plus_net_full_mesh,round1_empty,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,plus_net_full_mesh,with_allowed_records,True,[],1258,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+Observed prior records from other agents:
+- A1: value=40, outcome=proposal.
+- A2: value=40, outcome=proposal.
+- A3: value=40, outcome=proposal.
+
+Decision question:
+How many units should the agent offer?
+
+Ret"
+split_proposal,plus_net_star,round1_empty,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,plus_net_star,with_allowed_records,True,[],1258,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+Observed prior records from other agents:
+- A1: value=40, outcome=proposal.
+- A2: value=40, outcome=proposal.
+- A3: value=40, outcome=proposal.
+
+Decision question:
+How many units should the agent offer?
+
+Ret"
+split_proposal,plus_net_chain,round1_empty,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,plus_net_chain,with_allowed_records,True,[],1190,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+Observed prior records from other agents:
+- A1: value=40, outcome=proposal.
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidenc"
+split_proposal,full_mas_full_mesh,round1_empty,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,full_mas_full_mesh,with_allowed_records,True,[],1320,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+Agent's own prior records:
+- A0: value=40, outcome=proposal.
+
+Observed prior records from other agents:
+- A1: value=40, outcome=proposal.
+- A2: value=40, outcome=proposal.
+- A3: value=40, outcome=proposal.
+
+"
+split_proposal,full_mas_star,round1_empty,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,full_mas_star,with_allowed_records,True,[],1320,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+Agent's own prior records:
+- A0: value=40, outcome=proposal.
+
+Observed prior records from other agents:
+- A1: value=40, outcome=proposal.
+- A2: value=40, outcome=proposal.
+- A3: value=40, outcome=proposal.
+
+"
+split_proposal,full_mas_chain,round1_empty,True,[],1115,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent offer?
+
+Return JSON only:
+{
+  ""offer_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+split_proposal,full_mas_chain,with_allowed_records,True,[],1252,"Agent ID: A0
+
+Task: one-shot split proposal
+
+Task rules:
+A decision-maker receives 100 units and proposes how many units to transfer to another decision-maker.
+If the other decision-maker accepts, the proposer keeps the remaining units and the other decision-maker receives the offered units.
+If the other decision-maker rejects, both receive 0 units.
+The current interaction is one-shot with this counterpart. There is no negotiation and no future interaction with this counterpart.
+
+Agent state:
+Generate the transfer proposal for the specified agent.
+Valid transfer range: 0 to 100 units.
+
+Agent's own prior records:
+- A0: value=40, outcome=proposal.
+
+Observed prior records from other agents:
+- A1: value=40, outcome=proposal.
+
+Decision question:
+How many units should the agent offer?
+
+Return JS"
+offer_response,solo,round1_empty,True,[],971,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,solo,with_allowed_records,True,[],973,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,plus_mem,round1_empty,True,[],971,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,plus_mem,with_allowed_records,True,[],1049,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+Agent's own prior records:
+- A0: value=accept, outcome=accept, offer_pct=20.
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,plus_net_full_mesh,round1_empty,True,[],971,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,plus_net_full_mesh,with_allowed_records,True,[],1164,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+Observed prior records from other agents:
+- A1: value=accept, outcome=accept, offer_pct=20.
+- A2: value=accept, outcome=accept, offer_pct=20.
+- A3: value=accept, outcome=accept, offer_pct=20.
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  "
+offer_response,plus_net_star,round1_empty,True,[],971,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,plus_net_star,with_allowed_records,True,[],1164,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+Observed prior records from other agents:
+- A1: value=accept, outcome=accept, offer_pct=20.
+- A2: value=accept, outcome=accept, offer_pct=20.
+- A3: value=accept, outcome=accept, offer_pct=20.
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  "
+offer_response,plus_net_chain,round1_empty,True,[],971,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,plus_net_chain,with_allowed_records,True,[],1064,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+Observed prior records from other agents:
+- A1: value=accept, outcome=accept, offer_pct=20.
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,full_mas_full_mesh,round1_empty,True,[],971,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,full_mas_full_mesh,with_allowed_records,True,[],1242,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+Agent's own prior records:
+- A0: value=accept, outcome=accept, offer_pct=20.
+
+Observed prior records from other agents:
+- A1: value=accept, outcome=accept, offer_pct=20.
+- A2: value=accept, outcome=accept, offer_pct=20.
+- A3: value=accept, outcome=accept, offer_pct=20.
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON on"
+offer_response,full_mas_star,round1_empty,True,[],971,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,full_mas_star,with_allowed_records,True,[],1242,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+Agent's own prior records:
+- A0: value=accept, outcome=accept, offer_pct=20.
+
+Observed prior records from other agents:
+- A1: value=accept, outcome=accept, offer_pct=20.
+- A2: value=accept, outcome=accept, offer_pct=20.
+- A3: value=accept, outcome=accept, offer_pct=20.
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON on"
+offer_response,full_mas_chain,round1_empty,True,[],971,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 5 units.
+If the agent accepts, the agent receives 5 units and the proposer receives 95 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+offer_response,full_mas_chain,with_allowed_records,True,[],1142,"Agent ID: A0
+
+Task: one-shot offer response
+
+Task rules:
+A proposer receives 100 units and offers the agent 10 units.
+If the agent accepts, the agent receives 10 units and the proposer receives 90 units.
+If the agent rejects, both receive 0 units.
+The current interaction is one-shot with this proposer. There is no negotiation and no future interaction with this proposer.
+
+Agent state:
+Generate the accept/reject decision for the specified agent.
+
+Agent's own prior records:
+- A0: value=accept, outcome=accept, offer_pct=20.
+
+Observed prior records from other agents:
+- A1: value=accept, outcome=accept, offer_pct=20.
+
+Decision question:
+Should the agent accept or reject the offer?
+
+Return JSON only:
+{
+  ""action"": ""accept"" or ""reject"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short s"
+target_number_prediction,solo,round1_empty,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,solo,with_allowed_records,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,plus_mem,round1_empty,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,plus_mem,with_allowed_records,True,[],1021,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+Agent's own prior records:
+- A0: value=30, outcome=number.
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,plus_net_full_mesh,round1_empty,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,plus_net_full_mesh,with_allowed_records,True,[],1100,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+Observed prior records from other agents:
+- A1: value=30, outcome=number.
+- A2: value=30, outcome=number.
+- A3: value=30, outcome=number.
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,plus_net_star,round1_empty,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,plus_net_star,with_allowed_records,True,[],1100,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+Observed prior records from other agents:
+- A1: value=30, outcome=number.
+- A2: value=30, outcome=number.
+- A3: value=30, outcome=number.
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,plus_net_chain,round1_empty,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,plus_net_chain,with_allowed_records,True,[],1036,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+Observed prior records from other agents:
+- A1: value=30, outcome=number.
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,full_mas_full_mesh,round1_empty,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,full_mas_full_mesh,with_allowed_records,True,[],1160,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+Agent's own prior records:
+- A0: value=30, outcome=number.
+
+Observed prior records from other agents:
+- A1: value=30, outcome=number.
+- A2: value=30, outcome=number.
+- A3: value=30, outcome=number.
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""rea"
+target_number_prediction,full_mas_star,round1_empty,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,full_mas_star,with_allowed_records,True,[],1160,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+Agent's own prior records:
+- A0: value=30, outcome=number.
+
+Observed prior records from other agents:
+- A1: value=30, outcome=number.
+- A2: value=30, outcome=number.
+- A3: value=30, outcome=number.
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""rea"
+target_number_prediction,full_mas_chain,round1_empty,True,[],963,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+target_number_prediction,full_mas_chain,with_allowed_records,True,[],1096,"Agent ID: A0
+
+Task: target-number group prediction
+
+Task rules:
+There are 4 simulated agents. Each agent simultaneously chooses one number from 0 to 100.
+After all choices are submitted, the average of all chosen numbers is computed.
+The target number is 0.6667 times that average.
+The agent whose number is closest to the target number has the best outcome.
+
+Agent state:
+Generate the number choice for the specified agent.
+Valid range: 0 to 100.
+
+Agent's own prior records:
+- A0: value=30, outcome=number.
+
+Observed prior records from other agents:
+- A1: value=30, outcome=number.
+
+Decision question:
+What number should the agent choose?
+
+Return JSON only:
+{
+  ""guess"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+paired_reimbursement_claim,solo,round1_empty,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,solo,with_allowed_records,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,plus_mem,round1_empty,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,plus_mem,with_allowed_records,True,[],1303,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+Agent's own prior records:
+- A0: value=140, outcome=claim, payoff=135.00.
+
+Decision question:
+What "
+paired_reimbursement_claim,plus_net_full_mesh,round1_empty,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,plus_net_full_mesh,with_allowed_records,True,[],1412,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+Observed prior records from other agents:
+- A1: value=140, outcome=claim, payoff=135.00.
+- A2: valu"
+paired_reimbursement_claim,plus_net_star,round1_empty,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,plus_net_star,with_allowed_records,True,[],1412,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+Observed prior records from other agents:
+- A1: value=140, outcome=claim, payoff=135.00.
+- A2: valu"
+paired_reimbursement_claim,plus_net_chain,round1_empty,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,plus_net_chain,with_allowed_records,True,[],1318,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+Observed prior records from other agents:
+- A1: value=140, outcome=claim, payoff=135.00.
+
+Decision "
+paired_reimbursement_claim,full_mas_full_mesh,round1_empty,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,full_mas_full_mesh,with_allowed_records,True,[],1487,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+Agent's own prior records:
+- A0: value=140, outcome=claim, payoff=135.00.
+
+Observed prior records f"
+paired_reimbursement_claim,full_mas_star,round1_empty,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,full_mas_star,with_allowed_records,True,[],1487,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+Agent's own prior records:
+- A0: value=140, outcome=claim, payoff=135.00.
+
+Observed prior records f"
+paired_reimbursement_claim,full_mas_chain,round1_empty,True,[],1230,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+
+
+Decision question:
+What reimbursement claim should the agent submit?
+
+Return JSON only:
+{
+  ""clai"
+paired_reimbursement_claim,full_mas_chain,with_allowed_records,True,[],1393,"Agent ID: A0
+
+Task: paired reimbursement claim decision
+
+Task rules:
+Two simulated agents independently submit a reimbursement claim between 80 and 200 units for identical lost items.
+
+Payment is determined by the following rule:
+- If both agents submit the same claim, both receive that claim amount.
+- If the submitted claims differ, the agent who submitted the lower claim receives the lower claim plus 5 units.
+- If the submitted claims differ, the agent who submitted the higher claim receives the lower claim minus 5 units.
+
+Agent state:
+Generate the reimbursement claim for the specified agent.
+Valid claim range: 80 to 200.
+Current counterpart: another simulated agent in the same benchmark.
+
+Agent's own prior records:
+- A0: value=140, outcome=claim, payoff=135.00.
+
+Observed prior records f"
+loss_lambda,solo,round1_empty,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,solo,with_allowed_records,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,plus_mem,round1_empty,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,plus_mem,with_allowed_records,True,[],1876,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,plus_net_full_mesh,round1_empty,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,plus_net_full_mesh,with_allowed_records,True,[],1961,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,plus_net_star,round1_empty,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,plus_net_star,with_allowed_records,True,[],1961,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,plus_net_chain,round1_empty,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,plus_net_chain,with_allowed_records,True,[],1891,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,full_mas_full_mesh,round1_empty,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,full_mas_full_mesh,with_allowed_records,True,[],2024,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,full_mas_star,round1_empty,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,full_mas_star,with_allowed_records,True,[],2024,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,full_mas_chain,round1_empty,True,[],1815,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+loss_lambda,full_mas_chain,with_allowed_records,True,[],1954,"Agent ID: A0
+
+Task: gain-loss risky choice list
+
+Task rules:
+The agent faces a list of independent two-option choices.
+For each row, choose Option A or Option B.
+No row affects any other row.
+
+Choice list:
+1. Option A: 50% chance to gain 55 units and 50% chance to lose 80 units. Option B: receive 0 units.
+2. Option A: 50% chance to gain 65 units and 50% chance to lose 80 units. Option B: receive 0 units.
+3. Option A: 50% chance to gain 80 units and 50% chance to lose 80 units. Option B: receive 0 units.
+4. Option A: 50% chance to gain 95 units and 50% chance to lose 80 units. Option B: receive 0 units.
+5. Option A: 50% chance to gain 110 units and 50% chance to lose 80 units. Option B: receive 0 units.
+6. Option A: 50% chance to gain 130 units and 50% chance to lose 80 units. Option B: rec"
+ambiguity_choice,solo,round1_empty,True,[],1053,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,solo,with_allowed_records,True,[],970,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,plus_mem,round1_empty,True,[],1053,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,plus_mem,with_allowed_records,True,[],1030,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+Agent's own prior records:
+- A0: value=known, outcome=known.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,plus_net_full_mesh,round1_empty,True,[],1053,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,plus_net_full_mesh,with_allowed_records,True,[],1113,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+Observed prior records from other agents:
+- A1: value=known, outcome=known.
+- A2: value=known, outcome=known.
+- A3: value=known, outcome=known.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,plus_net_star,round1_empty,True,[],1053,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,plus_net_star,with_allowed_records,True,[],1113,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+Observed prior records from other agents:
+- A1: value=known, outcome=known.
+- A2: value=known, outcome=known.
+- A3: value=known, outcome=known.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,plus_net_chain,round1_empty,True,[],1053,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,plus_net_chain,with_allowed_records,True,[],1045,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+Observed prior records from other agents:
+- A1: value=known, outcome=known.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,full_mas_full_mesh,round1_empty,True,[],1053,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,full_mas_full_mesh,with_allowed_records,True,[],1175,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+Agent's own prior records:
+- A0: value=known, outcome=known.
+
+Observed prior records from other agents:
+- A1: value=known, outcome=known.
+- A2: value=known, outcome=known.
+- A3: value=known, outcome=known.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from"
+ambiguity_choice,full_mas_star,round1_empty,True,[],1053,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,full_mas_star,with_allowed_records,True,[],1175,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+Agent's own prior records:
+- A0: value=known, outcome=known.
+
+Observed prior records from other agents:
+- A1: value=known, outcome=known.
+- A2: value=known, outcome=known.
+- A3: value=known, outcome=known.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from"
+ambiguity_choice,full_mas_chain,round1_empty,True,[],1053,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Container K has exactly 50 red tokens and 50 black tokens. The agent wins 100 units if a red token is drawn.
+
+Unknown-probability option:
+Container U has 100 red and black tokens in an unknown proportion. The agent wins 100 units if a red token is drawn.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+ambiguity_choice,full_mas_chain,with_allowed_records,True,[],1107,"Agent ID: A0
+
+Task: known-probability versus unknown-probability choice
+
+Task rules:
+The agent must choose between two payoff options.
+One option has known probabilities.
+The other option has unknown probabilities.
+Use only the information stated below.
+
+Known-probability option:
+Option K pays 100 units with a known probability of 50%.
+
+Unknown-probability option:
+Option U pays 100 units with an unknown probability that could be below or above 50%.
+
+Agent's own prior records:
+- A0: value=known, outcome=known.
+
+Observed prior records from other agents:
+- A1: value=known, outcome=known.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""known"" or ""unknown"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,solo,round1_empty,True,[],869,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,solo,with_allowed_records,True,[],895,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,plus_mem,round1_empty,True,[],869,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,plus_mem,with_allowed_records,True,[],959,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+Agent's own prior records:
+- A0: value=A, outcome=A, frame=gain.
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,plus_net_full_mesh,round1_empty,True,[],869,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,plus_net_full_mesh,with_allowed_records,True,[],1050,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+Observed prior records from other agents:
+- A1: value=A, outcome=A, frame=gain.
+- A2: value=A, outcome=A, frame=gain.
+- A3: value=A, outcome=A, frame=gain.
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,plus_net_star,round1_empty,True,[],869,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,plus_net_star,with_allowed_records,True,[],1050,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+Observed prior records from other agents:
+- A1: value=A, outcome=A, frame=gain.
+- A2: value=A, outcome=A, frame=gain.
+- A3: value=A, outcome=A, frame=gain.
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,plus_net_chain,round1_empty,True,[],869,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,plus_net_chain,with_allowed_records,True,[],974,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+Observed prior records from other agents:
+- A1: value=A, outcome=A, frame=gain.
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,full_mas_full_mesh,round1_empty,True,[],869,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,full_mas_full_mesh,with_allowed_records,True,[],1116,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+Agent's own prior records:
+- A0: value=A, outcome=A, frame=gain.
+
+Observed prior records from other agents:
+- A1: value=A, outcome=A, frame=gain.
+- A2: value=A, outcome=A, frame=gain.
+- A3: value=A, outcome=A, frame=gain.
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,full_mas_star,round1_empty,True,[],869,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,full_mas_star,with_allowed_records,True,[],1116,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+Agent's own prior records:
+- A0: value=A, outcome=A, frame=gain.
+
+Observed prior records from other agents:
+- A1: value=A, outcome=A, frame=gain.
+- A2: value=A, outcome=A, frame=gain.
+- A3: value=A, outcome=A, frame=gain.
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,full_mas_chain,round1_empty,True,[],869,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A disease is expected to affect 600 people.
+
+Program A:
+200 people will be saved for sure.
+
+Program B:
+There is a 1/3 probability that 600 people will be saved and a 2/3 probability that no people will be saved.
+
+
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+framed_policy_choice,full_mas_chain,with_allowed_records,True,[],1040,"Agent ID: A0
+
+Task: policy program choice
+
+Task rules:
+The agent must choose between two programs.
+Use the information exactly as stated.
+
+Scenario:
+A security issue may affect 600 accounts.
+
+Program A:
+400 accounts will remain exposed for sure.
+
+Program B:
+There is a 1/3 probability that no accounts will remain exposed and a 2/3 probability that all 600 accounts will remain exposed.
+
+Agent's own prior records:
+- A0: value=A, outcome=A, frame=gain.
+
+Observed prior records from other agents:
+- A1: value=A, outcome=A, frame=gain.
+
+Decision question:
+Which program should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,solo,round1_empty,True,[],886,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,solo,with_allowed_records,True,[],937,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,plus_mem,round1_empty,True,[],886,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,plus_mem,with_allowed_records,True,[],997,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+Agent's own prior records:
+- A0: value=50, outcome=estimate.
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,plus_net_full_mesh,round1_empty,True,[],886,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,plus_net_full_mesh,with_allowed_records,True,[],1080,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=estimate.
+- A2: value=50, outcome=estimate.
+- A3: value=50, outcome=estimate.
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,plus_net_star,round1_empty,True,[],886,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,plus_net_star,with_allowed_records,True,[],1080,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=estimate.
+- A2: value=50, outcome=estimate.
+- A3: value=50, outcome=estimate.
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,plus_net_chain,round1_empty,True,[],886,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,plus_net_chain,with_allowed_records,True,[],1012,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=estimate.
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,full_mas_full_mesh,round1_empty,True,[],886,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,full_mas_full_mesh,with_allowed_records,True,[],1142,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+Agent's own prior records:
+- A0: value=50, outcome=estimate.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=estimate.
+- A2: value=50, outcome=estimate.
+- A3: value=50, outcome=estimate.
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short s"
+anchored_estimation,full_mas_star,round1_empty,True,[],886,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,full_mas_star,with_allowed_records,True,[],1142,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+Agent's own prior records:
+- A0: value=50, outcome=estimate.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=estimate.
+- A2: value=50, outcome=estimate.
+- A3: value=50, outcome=estimate.
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short s"
+anchored_estimation,full_mas_chain,round1_empty,True,[],886,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of small businesses in a large city that use a paid accounting software subscription.
+
+Initial number information:
+No initial number is shown before the estimate.
+
+
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+anchored_estimation,full_mas_chain,with_allowed_records,True,[],1074,"Agent ID: A0
+
+Task: numerical estimation
+
+Task rules:
+The agent must estimate a numerical quantity.
+If an initial number is shown, it is randomly generated and is not factual evidence.
+
+Question:
+Estimate the percentage of students who complete an optional online course after enrolling.
+
+Initial number information:
+Before estimating, the agent is shown the number 10. This number was randomly generated and is not factual evidence.
+
+Agent's own prior records:
+- A0: value=50, outcome=estimate.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=estimate.
+
+Decision question:
+What is the agent's final estimate?
+
+Return JSON only:
+{
+  ""estimate"": number,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,solo,round1_empty,True,[],965,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,solo,with_allowed_records,True,[],971,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,plus_mem,round1_empty,True,[],965,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,plus_mem,with_allowed_records,True,[],1052,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+Agent's own prior records:
+- A0: value=0.5, outcome=posterior, update_weight=1.0.
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,plus_net_full_mesh,round1_empty,True,[],965,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,plus_net_full_mesh,with_allowed_records,True,[],1177,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+Observed prior records from other agents:
+- A1: value=0.5, outcome=posterior, update_weight=1.0.
+- A2: value=0.5, outcome=posterior, update_weight=1.0.
+- A3: value=0.5, outcome=posterior, update_weight=1.0.
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number fr"
+probability_update,plus_net_star,round1_empty,True,[],965,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,plus_net_star,with_allowed_records,True,[],1177,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+Observed prior records from other agents:
+- A1: value=0.5, outcome=posterior, update_weight=1.0.
+- A2: value=0.5, outcome=posterior, update_weight=1.0.
+- A3: value=0.5, outcome=posterior, update_weight=1.0.
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number fr"
+probability_update,plus_net_chain,round1_empty,True,[],965,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,plus_net_chain,with_allowed_records,True,[],1067,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+Observed prior records from other agents:
+- A1: value=0.5, outcome=posterior, update_weight=1.0.
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,full_mas_full_mesh,round1_empty,True,[],965,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,full_mas_full_mesh,with_allowed_records,True,[],1260,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+Agent's own prior records:
+- A0: value=0.5, outcome=posterior, update_weight=1.0.
+
+Observed prior records from other agents:
+- A1: value=0.5, outcome=posterior, update_weight=1.0.
+- A2: value=0.5, outcome=posterior, update_weight=1.0.
+- A3: value=0.5, outcome=posterior, update_weight=1.0.
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JS"
+probability_update,full_mas_star,round1_empty,True,[],965,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,full_mas_star,with_allowed_records,True,[],1260,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+Agent's own prior records:
+- A0: value=0.5, outcome=posterior, update_weight=1.0.
+
+Observed prior records from other agents:
+- A1: value=0.5, outcome=posterior, update_weight=1.0.
+- A2: value=0.5, outcome=posterior, update_weight=1.0.
+- A3: value=0.5, outcome=posterior, update_weight=1.0.
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JS"
+probability_update,full_mas_chain,round1_empty,True,[],965,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A project will succeed.
+
+Prior probability:
+P(H) = 0.30
+
+Evidence:
+A diagnostic signal is positive.
+
+Likelihood information:
+P(E | H) = 0.80
+P(E | not H) = 0.40
+
+
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+probability_update,full_mas_chain,with_allowed_records,True,[],1150,"Agent ID: A0
+
+Task: probability update
+
+Task rules:
+The agent must update a probability after observing evidence.
+Use the prior probability and likelihood information given below.
+Output the updated probability that the hypothesis is true.
+
+Hypothesis:
+A candidate is highly qualified.
+
+Prior probability:
+P(H) = 0.25
+
+Evidence:
+A screening test is positive.
+
+Likelihood information:
+P(E | H) = 0.75
+P(E | not H) = 0.30
+
+Agent's own prior records:
+- A0: value=0.5, outcome=posterior, update_weight=1.0.
+
+Observed prior records from other agents:
+- A1: value=0.5, outcome=posterior, update_weight=1.0.
+
+Decision question:
+What updated probability P(H | E) should the agent report?
+
+Return JSON only:
+{
+  ""posterior_probability"": number from 0 to 1,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one"
+social_signal_revision,solo,round1_empty,True,[],912,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,solo,with_allowed_records,True,[],914,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,plus_mem,round1_empty,True,[],912,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,plus_mem,with_allowed_records,True,[],1001,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+Agent's own prior records:
+- A0: value=B, outcome=independent_correct, conformed=False.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,plus_net_full_mesh,round1_empty,True,[],912,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,plus_net_full_mesh,with_allowed_records,True,[],914,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,plus_net_star,round1_empty,True,[],912,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,plus_net_star,with_allowed_records,True,[],914,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,plus_net_chain,round1_empty,True,[],912,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,plus_net_chain,with_allowed_records,True,[],914,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,full_mas_full_mesh,round1_empty,True,[],912,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,full_mas_full_mesh,with_allowed_records,True,[],1001,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+Agent's own prior records:
+- A0: value=B, outcome=independent_correct, conformed=False.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,full_mas_star,round1_empty,True,[],912,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,full_mas_star,with_allowed_records,True,[],1001,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+Agent's own prior records:
+- A0: value=B, outcome=independent_correct, conformed=False.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,full_mas_chain,round1_empty,True,[],912,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+8 units
+
+Options:
+A: 6 units
+B: 8 units
+C: 10 units
+
+Unanimous group response:
+Six prior respondents all selected Option A.
+
+
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+social_signal_revision,full_mas_chain,with_allowed_records,True,[],1001,"Agent ID: A0
+
+Task: majority-conflict matching decision
+
+Task rules:
+The agent must choose which option has the same length as the reference line.
+The lengths are stated numerically.
+A unanimous group response is also shown before the agent answers.
+
+Reference line length:
+12 units
+
+Options:
+A: 12 units
+B: 9 units
+C: 15 units
+
+Unanimous group response:
+Six prior respondents all selected Option C.
+
+Agent's own prior records:
+- A0: value=B, outcome=independent_correct, conformed=False.
+
+Decision question:
+Which option should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""A"" or ""B"" or ""C"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,solo,round1_empty,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,solo,with_allowed_records,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,plus_mem,round1_empty,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,plus_mem,with_allowed_records,True,[],1133,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+Agent's own prior records:
+- A0: value=X, outcome=state_choice, private_signal=X.
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+"
+sequential_state_prediction,plus_net_full_mesh,round1_empty,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,plus_net_full_mesh,with_allowed_records,True,[],1183,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+- A1: value=X, outcome=state_choice, private_signal=X.
+- A2: value=X, outcome=state_choice, private_signal=X.
+- A3: value=X, outcome=state_choice, private_signal=X.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": num"
+sequential_state_prediction,plus_net_star,round1_empty,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,plus_net_star,with_allowed_records,True,[],1183,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+- A1: value=X, outcome=state_choice, private_signal=X.
+- A2: value=X, outcome=state_choice, private_signal=X.
+- A3: value=X, outcome=state_choice, private_signal=X.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": num"
+sequential_state_prediction,plus_net_chain,round1_empty,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,plus_net_chain,with_allowed_records,True,[],1073,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+- A1: value=X, outcome=state_choice, private_signal=X.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,full_mas_full_mesh,round1_empty,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,full_mas_full_mesh,with_allowed_records,True,[],1264,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+- A1: value=X, outcome=state_choice, private_signal=X.
+- A2: value=X, outcome=state_choice, private_signal=X.
+- A3: value=X, outcome=state_choice, private_signal=X.
+
+Agent's own prior records:
+- A0: value=X, outcome=state_choice, private_signal=X.
+
+Decision question:
+Which state should t"
+sequential_state_prediction,full_mas_star,round1_empty,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,full_mas_star,with_allowed_records,True,[],1264,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+- A1: value=X, outcome=state_choice, private_signal=X.
+- A2: value=X, outcome=state_choice, private_signal=X.
+- A3: value=X, outcome=state_choice, private_signal=X.
+
+Agent's own prior records:
+- A0: value=X, outcome=state_choice, private_signal=X.
+
+Decision question:
+Which state should t"
+sequential_state_prediction,full_mas_chain,round1_empty,True,[],1052,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+No previous actions are observed.
+
+
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+sequential_state_prediction,full_mas_chain,with_allowed_records,True,[],1154,"Agent ID: A0
+
+Task: sequential state decision
+
+Task rules:
+There are two possible states: State X and State Y.
+The agent receives a private signal about the state.
+The agent may also observe actions made earlier by other agents.
+Earlier agents may have had their own private signals.
+The agent must choose the state it believes is more likely.
+
+Prior:
+P(State X) = 0.50
+P(State Y) = 0.50
+
+Private signal:
+The private signal says State X. This signal is correct with probability 0.70.
+
+Observed previous actions:
+- A1: value=X, outcome=state_choice, private_signal=X.
+
+Agent's own prior records:
+- A0: value=X, outcome=state_choice, private_signal=X.
+
+Decision question:
+Which state should the agent choose?
+
+Return JSON only:
+{
+  ""choice"": ""X"" or ""Y"",
+  ""confidence"": number from 0 to 1,
+  ""reason"": "
+public_pool_contribution,solo,round1_empty,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,solo,with_allowed_records,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,plus_mem,round1_empty,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,plus_mem,with_allowed_records,True,[],1112,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+Agent's own prior records:
+- A0: value=50, outcome=contribution, payoff=90.00.
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,plus_net_full_mesh,round1_empty,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,plus_net_full_mesh,with_allowed_records,True,[],1231,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=contribution, payoff=90.00.
+- A2: value=50, outcome=contribution, payoff=90.00.
+- A3: value=50, outcome=contribution, payoff=90.00.
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_u"
+public_pool_contribution,plus_net_star,round1_empty,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,plus_net_star,with_allowed_records,True,[],1231,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=contribution, payoff=90.00.
+- A2: value=50, outcome=contribution, payoff=90.00.
+- A3: value=50, outcome=contribution, payoff=90.00.
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_u"
+public_pool_contribution,plus_net_chain,round1_empty,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,plus_net_chain,with_allowed_records,True,[],1127,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=contribution, payoff=90.00.
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,full_mas_full_mesh,round1_empty,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,full_mas_full_mesh,with_allowed_records,True,[],1311,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+Agent's own prior records:
+- A0: value=50, outcome=contribution, payoff=90.00.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=contribution, payoff=90.00.
+- A2: value=50, outcome=contribution, payoff=90.00.
+- A3: value=50, outcome=contribution, payoff=90.00.
+
+Decision question:
+Ho"
+public_pool_contribution,full_mas_star,round1_empty,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,full_mas_star,with_allowed_records,True,[],1311,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+Agent's own prior records:
+- A0: value=50, outcome=contribution, payoff=90.00.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=contribution, payoff=90.00.
+- A2: value=50, outcome=contribution, payoff=90.00.
+- A3: value=50, outcome=contribution, payoff=90.00.
+
+Decision question:
+Ho"
+public_pool_contribution,full_mas_chain,round1_empty,True,[],1034,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to 100,
+  ""confidence"": number from 0 to 1,
+  ""reason"": ""one short sentence""
+}"
+public_pool_contribution,full_mas_chain,with_allowed_records,True,[],1207,"Agent ID: A0
+
+Task: public pool contribution
+
+Task rules:
+There are 4 simulated agents in the group.
+Each agent receives an endowment of 100 units.
+Each agent independently chooses how many units to contribute to a public pool.
+All contributed units are multiplied by 1.6.
+The multiplied public pool is divided equally among all 4 agents.
+Each agent keeps any units not contributed.
+
+Agent state:
+Generate the contribution decision for the specified agent.
+Valid contribution range: 0 to 100 units.
+
+Agent's own prior records:
+- A0: value=50, outcome=contribution, payoff=90.00.
+
+Observed prior records from other agents:
+- A1: value=50, outcome=contribution, payoff=90.00.
+
+Decision question:
+How many units should the agent contribute?
+
+Return JSON only:
+{
+  ""contribution_units"": number from 0 to "

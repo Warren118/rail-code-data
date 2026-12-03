@@ -1,0 +1,13 @@
+evaluated_model,comparison_name,primary_outcome,condition_x,condition_y,judge_models,x_wins,y_wins,ties,n,x_decisive_win_rate,x_tie_adjusted_score,macro_mean_x_score,tie_rate
+gemini-3.1-flash-lite,attribution_added_C4_vs_C2,overall_human_likeness,C4_full_rail,C2_profile_only,2,92,36,0,128,0.71875,0.71875,0.71875,0.0
+gemini-3.1-flash-lite,attribution_gain_C3_vs_C1,overall_human_likeness,C3_attribution_only,C1_generic_target,2,80,48,0,128,0.625,0.625,0.625,0.0
+gemini-3.1-flash-lite,full_gain_C4_vs_C0,overall_human_likeness,C4_full_rail,C0_baseline,2,125,3,0,128,0.9765625,0.9765625,0.9765625,0.0
+gemini-3.1-flash-lite,full_gain_C4_vs_C1,overall_human_likeness,C4_full_rail,C1_generic_target,2,117,11,0,128,0.9140625,0.9140625,0.9140625,0.0
+gemini-3.1-flash-lite,profile_added_C4_vs_C3,overall_human_likeness,C4_full_rail,C3_attribution_only,2,109,19,0,128,0.8515625,0.8515625,0.8515625,0.0
+gemini-3.1-flash-lite,profile_gain_C2_vs_C1,overall_human_likeness,C2_profile_only,C1_generic_target,2,114,14,0,128,0.890625,0.890625,0.890625,0.0
+gpt-5.4-mini,attribution_added_C4_vs_C2,overall_human_likeness,C4_full_rail,C2_profile_only,2,56,72,0,128,0.4375,0.4375,0.4375,0.0
+gpt-5.4-mini,attribution_gain_C3_vs_C1,overall_human_likeness,C3_attribution_only,C1_generic_target,2,103,25,0,128,0.8046875,0.8046875,0.8046875,0.0
+gpt-5.4-mini,full_gain_C4_vs_C0,overall_human_likeness,C4_full_rail,C0_baseline,2,97,31,0,128,0.7578125,0.7578125,0.7578125,0.0
+gpt-5.4-mini,full_gain_C4_vs_C1,overall_human_likeness,C4_full_rail,C1_generic_target,2,87,41,0,128,0.6796875,0.6796875,0.6796875,0.0
+gpt-5.4-mini,profile_added_C4_vs_C3,overall_human_likeness,C4_full_rail,C3_attribution_only,2,60,68,0,128,0.46875,0.46875,0.46875,0.0
+gpt-5.4-mini,profile_gain_C2_vs_C1,overall_human_likeness,C2_profile_only,C1_generic_target,2,90,38,0,128,0.703125,0.703125,0.703125,0.0

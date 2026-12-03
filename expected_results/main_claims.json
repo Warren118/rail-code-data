@@ -1,0 +1,63 @@
+{
+  "controlled": {
+    "block1_summary_rows": 288,
+    "block2_summary_rows": 288,
+    "models": 3,
+    "probes": 12,
+    "configurations": 8,
+    "repeats": 10,
+    "rounds": 7,
+    "near_invariant_profile_cells": 16,
+    "memory_communication_complete_cells": 33,
+    "memory_communication_ci_nonzero_cells": 11,
+    "topology_narrowed_cells": 10,
+    "topology_widened_cells": 0,
+    "mean_topology_range_without_memory": 0.192,
+    "mean_topology_range_with_memory": 0.136,
+    "profile_drift_rho": 0.86,
+    "anchor_topk_mean_jaccard": 0.956,
+    "cross_half_median_rho": 0.842
+  },
+  "ria": {
+    "joint_positive_cells": 13,
+    "joint_negative_cells": 5,
+    "joint_mixed_or_unchanged_cells": 18,
+    "held_out_wins": 17,
+    "held_out_total": 22,
+    "held_out_p": 0.017,
+    "held_out_mean_margin": 0.161,
+    "joint_temporal_drift_cells": 5
+  },
+  "human_validation": {
+    "raters": 5,
+    "items": 48,
+    "ratings": 240,
+    "majority_resolved_items": 45,
+    "agreement_with_claude": 0.889,
+    "agreement_with_gpt": 0.822,
+    "kappa_with_claude": 0.777,
+    "kappa_with_gpt": 0.643
+  },
+  "applications": {
+    "primary_estimates": [
+      {"application": "MiroFish", "model": "Gemini", "contrast": "C4-C3G", "point": 0.8964286, "ci95_low": 0.8321429, "ci95_high": 0.9583333},
+      {"application": "MiroFish", "model": "Gemini", "contrast": "C4-C8", "point": 0.6620238, "ci95_low": 0.5610714, "ci95_high": 0.7572619},
+      {"application": "MiroFish", "model": "Gemini", "contrast": "C4-C7B", "point": 0.4972619, "ci95_low": 0.4031548, "ci95_high": 0.5901786},
+      {"application": "MiroFish", "model": "GPT", "contrast": "C4-C3G", "point": 0.6234812, "ci95_low": 0.4926190, "ci95_high": 0.7281530},
+      {"application": "MiroFish", "model": "GPT", "contrast": "C4-C8", "point": 0.4768651, "ci95_low": 0.3315873, "ci95_high": 0.6346032},
+      {"application": "MiroFish", "model": "GPT", "contrast": "C4-C7B", "point": 0.4117094, "ci95_low": 0.3039316, "ci95_high": 0.5134615},
+      {"application": "Trading", "model": "Gemini", "contrast": "C4-C3G", "point": 0.0060654, "ci95_low": 0.0012083, "ci95_high": 0.0115928},
+      {"application": "Trading", "model": "Gemini", "contrast": "C4-C8", "point": 0.0052779, "ci95_low": 0.0009532, "ci95_high": 0.0102353},
+      {"application": "Trading", "model": "Gemini", "contrast": "C4-C7B", "point": 0.0037690, "ci95_low": -0.0019100, "ci95_high": 0.0101270},
+      {"application": "Trading", "model": "GPT", "contrast": "C4-C3G", "point": -0.0005680, "ci95_low": -0.0062530, "ci95_high": 0.0050650},
+      {"application": "Trading", "model": "GPT", "contrast": "C4-C8", "point": 0.0007180, "ci95_low": -0.0034410, "ci95_high": 0.0051600},
+      {"application": "Trading", "model": "GPT", "contrast": "C4-C7B", "point": -0.0003430, "ci95_low": -0.0043780, "ci95_high": 0.0037540},
+      {"application": "ChatDev", "model": "Gemini", "contrast": "C4V-C3G", "point": -0.0200000, "ci95_low": -0.1000000, "ci95_high": 0.0400000},
+      {"application": "ChatDev", "model": "Gemini", "contrast": "C4V-C8", "point": 0.0000000, "ci95_low": -0.0800000, "ci95_high": 0.0800000},
+      {"application": "ChatDev", "model": "Gemini", "contrast": "C4V-C7B", "point": 0.0600000, "ci95_low": 0.0000000, "ci95_high": 0.1400000},
+      {"application": "ChatDev", "model": "GPT", "contrast": "C4V-C3G", "point": 0.0204000, "ci95_low": -0.0612000, "ci95_high": 0.1020000},
+      {"application": "ChatDev", "model": "GPT", "contrast": "C4V-C8", "point": 0.0204000, "ci95_low": -0.0612000, "ci95_high": 0.1020000},
+      {"application": "ChatDev", "model": "GPT", "contrast": "C4V-C7B", "point": 0.0000000, "ci95_low": -0.0800000, "ci95_high": 0.0800000}
+    ]
+  }
+}

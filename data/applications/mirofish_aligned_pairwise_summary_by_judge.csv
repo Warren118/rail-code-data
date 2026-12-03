@@ -1,0 +1,17 @@
+judge_model,evaluated_model,comparison_name,primary_outcome,condition_x,condition_y,x_wins,y_wins,ties,n,x_decisive_win_rate,x_tie_adjusted_score,tie_rate
+claude-opus-4-8,gemini-3.1-flash-lite,full_vs_wrong_profile_C4_vs_C8,overall_human_likeness,C4_full_rail,C8_wrong_profile_full,39,25,0,64,0.609375,0.609375,0.0
+claude-opus-4-8,gemini-3.1-flash-lite,full_vs_wrong_routing_C4_vs_C7B,overall_human_likeness,C4_full_rail,C7_wrong_routing_blind,37,27,0,64,0.578125,0.578125,0.0
+claude-opus-4-8,gemini-3.1-flash-lite,generic_routed_vs_generic_C3G_vs_C1,overall_human_likeness,C3_generic_routed,C1_generic_target,42,22,0,64,0.65625,0.65625,0.0
+claude-opus-4-8,gemini-3.1-flash-lite,profile_content_vs_generic_routed_C4_vs_C3G,overall_human_likeness,C4_full_rail,C3_generic_routed,56,8,0,64,0.875,0.875,0.0
+claude-opus-4-8,gpt-5.4-mini,full_vs_wrong_profile_C4_vs_C8,overall_human_likeness,C4_full_rail,C8_wrong_profile_full,23,41,0,64,0.359375,0.359375,0.0
+claude-opus-4-8,gpt-5.4-mini,full_vs_wrong_routing_C4_vs_C7B,overall_human_likeness,C4_full_rail,C7_wrong_routing_blind,26,38,0,64,0.40625,0.40625,0.0
+claude-opus-4-8,gpt-5.4-mini,generic_routed_vs_generic_C3G_vs_C1,overall_human_likeness,C3_generic_routed,C1_generic_target,31,33,0,64,0.484375,0.484375,0.0
+claude-opus-4-8,gpt-5.4-mini,profile_content_vs_generic_routed_C4_vs_C3G,overall_human_likeness,C4_full_rail,C3_generic_routed,44,20,0,64,0.6875,0.6875,0.0
+gpt-5.5,gemini-3.1-flash-lite,full_vs_wrong_profile_C4_vs_C8,overall_human_likeness,C4_full_rail,C8_wrong_profile_full,45,19,0,64,0.703125,0.703125,0.0
+gpt-5.5,gemini-3.1-flash-lite,full_vs_wrong_routing_C4_vs_C7B,overall_human_likeness,C4_full_rail,C7_wrong_routing_blind,25,39,0,64,0.390625,0.390625,0.0
+gpt-5.5,gemini-3.1-flash-lite,generic_routed_vs_generic_C3G_vs_C1,overall_human_likeness,C3_generic_routed,C1_generic_target,39,25,0,64,0.609375,0.609375,0.0
+gpt-5.5,gemini-3.1-flash-lite,profile_content_vs_generic_routed_C4_vs_C3G,overall_human_likeness,C4_full_rail,C3_generic_routed,55,9,0,64,0.859375,0.859375,0.0
+gpt-5.5,gpt-5.4-mini,full_vs_wrong_profile_C4_vs_C8,overall_human_likeness,C4_full_rail,C8_wrong_profile_full,32,32,0,64,0.5,0.5,0.0
+gpt-5.5,gpt-5.4-mini,full_vs_wrong_routing_C4_vs_C7B,overall_human_likeness,C4_full_rail,C7_wrong_routing_blind,27,37,0,64,0.421875,0.421875,0.0
+gpt-5.5,gpt-5.4-mini,generic_routed_vs_generic_C3G_vs_C1,overall_human_likeness,C3_generic_routed,C1_generic_target,39,25,0,64,0.609375,0.609375,0.0
+gpt-5.5,gpt-5.4-mini,profile_content_vs_generic_routed_C4_vs_C3G,overall_human_likeness,C4_full_rail,C3_generic_routed,39,25,0,64,0.609375,0.609375,0.0

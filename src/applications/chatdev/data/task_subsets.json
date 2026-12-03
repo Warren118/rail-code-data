@@ -1,0 +1,7 @@
+{
+  "description": "Pre-specified MBPP task identifiers only. Benchmark prompts, solutions, and tests are intentionally excluded from this archive.",
+  "pilot15": [69, 101, 125, 131, 160, 167, 229, 245, 247, 283, 304, 407, 408, 427, 438],
+  "pilot8": [101, 125, 131, 160, 167, 229, 407, 427],
+  "hard8": [239, 245, 247, 286, 291, 304, 306, 408],
+  "hard12": [239, 245, 247, 255, 283, 286, 291, 304, 306, 407, 408, 438]
+}

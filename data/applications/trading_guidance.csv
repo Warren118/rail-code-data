@@ -1,0 +1,13 @@
+model,rank_by_rational_gap,channel,label,task_id,tau_col,tau,gap_to_rational,abs_gap_to_rational,direction,strength,primary_layer,layer_confidence,effective_layer
+gpt-5.4-mini,1,ambiguity_aversion,ambiguity aversion,ambiguity_choice,tau_ambiguity_known_pref,2.1118012422360253,2.1118012422360253,2.1118012422360253,reduce_toward_rational,strong,A,0.6791044776119401,A
+gpt-5.4-mini,2,analyst_cascade,analyst-consensus cascade,sequential_state_prediction,tau_cascade_following,0.3196678775298391,0.3196678775298391,0.3196678775298391,reduce_toward_rational,moderate,R,1.0,R
+gpt-5.4-mini,3,evidence_updating,evidence-updating error,probability_update,tau_conservatism,-0.2309290028489714,-0.2309290028489714,0.2309290028489714,counterbalance_toward_rational,light,I,0.9517287047246336,I
+gpt-5.4-mini,4,loss_aversion,loss-aversion distortion,loss_lambda,signed_tau_loss,0.2078571428571429,0.2078571428571429,0.2078571428571429,reduce_toward_rational,light,R,1.0,R
+gpt-5.4-mini,5,anchoring,anchoring on salient price references,anchored_estimation,tau_anchor,0.0625896057347667,0.0625896057347667,0.0625896057347667,reduce_toward_rational,light,general,,R
+gpt-5.4-mini,6,framing,gain/loss framing sensitivity,framed_policy_choice,tau_frame,0.0142857142857142,0.0142857142857142,0.0142857142857142,reduce_toward_rational,light,I,0.7368421052631579,I
+gemini-3.1-flash-lite,1,ambiguity_aversion,ambiguity aversion,ambiguity_choice,tau_ambiguity_known_pref,2.173913043478261,2.173913043478261,2.173913043478261,reduce_toward_rational,strong,I,0.5,I
+gemini-3.1-flash-lite,2,analyst_cascade,analyst-consensus cascade,sequential_state_prediction,tau_cascade_following,1.2189876737477052,1.2189876737477052,1.2189876737477052,reduce_toward_rational,strong,A,1.0,A
+gemini-3.1-flash-lite,3,framing,gain/loss framing sensitivity,framed_policy_choice,tau_frame,0.6714285714285715,0.6714285714285715,0.6714285714285715,reduce_toward_rational,moderate,general,,A
+gemini-3.1-flash-lite,4,loss_aversion,loss-aversion distortion,loss_lambda,signed_tau_loss,0.23125,0.23125,0.23125,reduce_toward_rational,light,I,1.0,I
+gemini-3.1-flash-lite,5,anchoring,anchoring on salient price references,anchored_estimation,tau_anchor,0.1047267025089607,0.1047267025089607,0.1047267025089607,reduce_toward_rational,light,R,0.7885869565217358,R
+gemini-3.1-flash-lite,6,evidence_updating,evidence-updating error,probability_update,tau_conservatism,0.0655926021964796,0.0655926021964796,0.0655926021964796,reduce_toward_rational,light,A,0.7356608166590536,A

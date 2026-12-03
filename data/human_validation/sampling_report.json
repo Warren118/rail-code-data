@@ -1,0 +1,23 @@
+{
+  "dataset_id": "mirofish-human-v1-bd334c0d2457",
+  "seed": 20260722,
+  "items": 48,
+  "per_model_comparison_cell": 8,
+  "sampling_does_not_condition_on_judge_choice": true,
+  "counts_by_model_and_comparison": {
+    "gemini-3.1-flash-lite | full_vs_wrong_profile_C4_vs_C8": 8,
+    "gemini-3.1-flash-lite | full_vs_wrong_routing_C4_vs_C7B": 8,
+    "gemini-3.1-flash-lite | profile_content_vs_generic_routed_C4_vs_C3G": 8,
+    "gpt-5.4-mini | full_vs_wrong_profile_C4_vs_C8": 8,
+    "gpt-5.4-mini | full_vs_wrong_routing_C4_vs_C7B": 8,
+    "gpt-5.4-mini | profile_content_vs_generic_routed_C4_vs_C3G": 8
+  },
+  "counts_by_prestige": {
+    "high": 24,
+    "neutral": 24
+  },
+  "judge_models": [
+    "claude-opus-4-8",
+    "gpt-5.5"
+  ]
+}

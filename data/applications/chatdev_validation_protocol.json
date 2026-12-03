@@ -1,0 +1,25 @@
+{
+  "purpose": "Frozen provenance for a fresh aligned ChatDev profile-routing validation suite.",
+  "legacy_runs": {
+    "gpt-5.4-mini": "<ChatDev-root>\\block3_D_chatdev_nl_hidden_signature50_t1200",
+    "gemini-3.1-flash-lite": "<ChatDev-root>\\block3_D_chatdev_nl_hidden_signature50_gemini_t1200"
+  },
+  "new_conditions": [
+    "C0",
+    "C1",
+    "C2V",
+    "C3G",
+    "C4V",
+    "C7B",
+    "C8"
+  ],
+  "comparison_rule": "Evaluate the aligned protocol only within its fresh run. Do not merge it with legacy C0-C4 because legacy C4 used a different compact guidance prompt.",
+  "copied_files": [
+    "<ChatDev-root>\\block3_D_aligned_protocol_v1\\source_snapshot\\gpt-5.4-mini_block3D_chatdev_trials.csv",
+    "<ChatDev-root>\\block3_D_aligned_protocol_v1\\source_snapshot\\gpt-5.4-mini_chatdev_tasks_used.jsonl",
+    "<ChatDev-root>\\block3_D_aligned_protocol_v1\\source_snapshot\\gpt-5.4-mini_block3D_chatdev_manifest.json",
+    "<ChatDev-root>\\block3_D_aligned_protocol_v1\\source_snapshot\\gemini-3.1-flash-lite_block3D_chatdev_trials.csv",
+    "<ChatDev-root>\\block3_D_aligned_protocol_v1\\source_snapshot\\gemini-3.1-flash-lite_chatdev_tasks_used.jsonl",
+    "<ChatDev-root>\\block3_D_aligned_protocol_v1\\source_snapshot\\gemini-3.1-flash-lite_block3D_chatdev_manifest.json"
+  ]
+}

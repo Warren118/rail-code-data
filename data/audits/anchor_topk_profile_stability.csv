@@ -1,0 +1,10 @@
+application,model,target_tau,top_k,original_top_tasks,mean_jaccard_under_pm20_anchor_noise,exact_topk_set_stability
+social_simulation,claude-haiku-4-5-20251001,1.0,3,offer_response;social_signal_revision;sequential_state_prediction,1.0,1.0
+social_simulation,gemini-3.1-flash-lite-preview,1.0,3,social_signal_revision;offer_response;split_proposal,0.7455,0.491
+social_simulation,gpt-5.4-mini,1.0,3,social_signal_revision;offer_response;public_pool_contribution,1.0,1.0
+financial_decision,claude-haiku-4-5-20251001,0.0,3,ambiguity_choice;probability_update;framed_policy_choice,1.0,1.0
+financial_decision,gemini-3.1-flash-lite-preview,0.0,3,ambiguity_choice;sequential_state_prediction;framed_policy_choice,1.0,1.0
+financial_decision,gpt-5.4-mini,0.0,3,ambiguity_choice;sequential_state_prediction;probability_update,0.8621,0.7242
+collaborative_software,claude-haiku-4-5-20251001,0.0,3,probability_update;framed_policy_choice;sequential_state_prediction,1.0,1.0
+collaborative_software,gemini-3.1-flash-lite-preview,0.0,3,sequential_state_prediction;framed_policy_choice;anchored_estimation,1.0,1.0
+collaborative_software,gpt-5.4-mini,0.0,3,sequential_state_prediction;probability_update;anchored_estimation,1.0,1.0

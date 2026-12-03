@@ -1,0 +1,19 @@
+application,model,contrast,estimand,point,ci95_low,ci95_high,diagnostic_component,source
+MiroFish,Gemini,C4-C3G,RAIL preference,0.8964286,0.8321429,0.9583333,profile content,block3_B.../pairwise_judge_aligned_new/block3_B_pairwise_judge_rows.csv
+MiroFish,Gemini,C4-C8,RAIL preference,0.6620238,0.5610714,0.7572619,profile specificity,block3_B.../pairwise_judge_aligned_new/block3_B_pairwise_judge_rows.csv
+MiroFish,Gemini,C4-C7B,RAIL preference,0.4972619,0.4031548,0.5901786,routing specificity,block3_B.../pairwise_judge_aligned_new/block3_B_pairwise_judge_rows.csv
+MiroFish,GPT,C4-C3G,RAIL preference,0.6234812,0.492619,0.728153,profile content,block3_B.../pairwise_judge_aligned_new/block3_B_pairwise_judge_rows.csv
+MiroFish,GPT,C4-C8,RAIL preference,0.4768651,0.3315873,0.6346032,profile specificity,block3_B.../pairwise_judge_aligned_new/block3_B_pairwise_judge_rows.csv
+MiroFish,GPT,C4-C7B,RAIL preference,0.4117094,0.3039316,0.5134615,routing specificity,block3_B.../pairwise_judge_aligned_new/block3_B_pairwise_judge_rows.csv
+Trading,Gemini,C4-C3G,return-error gain,0.0060654,0.0012083,0.0115928,profile content,block3_A.../analysis/block3_A_trading_paired_cluster_tests_v2.csv
+Trading,Gemini,C4-C8,return-error gain,0.0052779,0.0009532,0.0102353,profile specificity,block3_A.../analysis/block3_A_trading_paired_cluster_tests_v2.csv
+Trading,Gemini,C4-C7B,return-error gain,0.003769,-0.00191,0.010127,routing specificity,block3_A.../analysis/block3_A_trading_paired_cluster_tests_v2.csv
+Trading,GPT,C4-C3G,return-error gain,-0.000568,-0.006253,0.005065,profile content,block3_A.../analysis/block3_A_trading_paired_cluster_tests_v2.csv
+Trading,GPT,C4-C8,return-error gain,0.000718,-0.003441,0.00516,profile specificity,block3_A.../analysis/block3_A_trading_paired_cluster_tests_v2.csv
+Trading,GPT,C4-C7B,return-error gain,-0.000343,-0.004378,0.003754,routing specificity,block3_A.../analysis/block3_A_trading_paired_cluster_tests_v2.csv
+ChatDev,Gemini,C4V-C3G,hidden-pass gain,-0.02,-0.1,0.04,profile content,block3_D_aligned_protocol_v1/hidden_eval/block3D_chatdev_hidden_ablation_comparisons.csv
+ChatDev,Gemini,C4V-C8,hidden-pass gain,0,-0.08,0.08,profile specificity,block3_D_aligned_protocol_v1/hidden_eval/block3D_chatdev_hidden_ablation_comparisons.csv
+ChatDev,Gemini,C4V-C7B,hidden-pass gain,0.06,0,0.14,routing specificity,block3_D_aligned_protocol_v1/hidden_eval/block3D_chatdev_hidden_ablation_comparisons.csv
+ChatDev,GPT,C4V-C3G,hidden-pass gain,0.0204,-0.0612,0.102,profile content,block3_D_aligned_protocol_v1/hidden_eval/block3D_chatdev_hidden_ablation_comparisons.csv
+ChatDev,GPT,C4V-C8,hidden-pass gain,0.0204,-0.0612,0.102,profile specificity,block3_D_aligned_protocol_v1/hidden_eval/block3D_chatdev_hidden_ablation_comparisons.csv
+ChatDev,GPT,C4V-C7B,hidden-pass gain,0,-0.08,0.08,routing specificity,block3_D_aligned_protocol_v1/hidden_eval/block3D_chatdev_hidden_ablation_comparisons.csv

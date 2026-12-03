@@ -1,0 +1,76 @@
+{
+  "method": {
+    "cell_test": "exact two-sided paired sign-flip test over repeat-level effects",
+    "multiplicity": "Benjamini-Hochberg within each pre-specified family",
+    "q": 0.05,
+    "reliability": "disjoint 5/5 repeat halves; all 126 unique balanced partitions"
+  },
+  "multiplicity_families": [
+    {
+      "family": "memory_communication_interaction",
+      "n_tests": 33,
+      "uncorrected_p_lt_05": 9,
+      "uncorrected_positive": 4,
+      "uncorrected_negative": 5,
+      "bh_q_lt_05": 8,
+      "bh_positive": 4,
+      "bh_negative": 4
+    },
+    {
+      "family": "memory_topology_range_narrowing",
+      "n_tests": 36,
+      "uncorrected_p_lt_05": 9,
+      "uncorrected_positive": 9,
+      "uncorrected_negative": 0,
+      "bh_q_lt_05": 7,
+      "bh_positive": 7,
+      "bh_negative": 0
+    },
+    {
+      "family": "round1_round7_drift",
+      "n_tests": 108,
+      "uncorrected_p_lt_05": 26,
+      "uncorrected_positive": 7,
+      "uncorrected_negative": 19,
+      "bh_q_lt_05": 19,
+      "bh_positive": 6,
+      "bh_negative": 13
+    },
+    {
+      "family": "joint_ria_response",
+      "n_tests": 36,
+      "uncorrected_p_lt_05": 14,
+      "uncorrected_positive": 12,
+      "uncorrected_negative": 2,
+      "bh_q_lt_05": 14,
+      "bh_positive": 12,
+      "bh_negative": 2
+    }
+  ],
+  "reliability": {
+    "full_sample_rho": 0.8567465983616203,
+    "fixed_half": {
+      "split_id": 1,
+      "half_a": "1,2,3,4,5",
+      "half_b": "6,7,8,9,10",
+      "within_a_rho": 0.8488371921593658,
+      "within_b_rho": 0.8583544183127286,
+      "cross_range_a_drift_b_rho": 0.8216218189135684,
+      "cross_range_b_drift_a_rho": 0.855646410771265,
+      "range_test_retest_rho": 0.9627218934911241,
+      "drift_test_retest_rho": 0.9186337438476241
+    },
+    "all_balanced_splits": {
+      "n_unique_partitions": 126,
+      "n_directional_cross_estimates": 252,
+      "cross_half_median_rho": 0.8416790728059427,
+      "cross_half_q025_rho": 0.7794899011178729,
+      "cross_half_q975_rho": 0.8727927242470557,
+      "cross_half_min_rho": 0.732686835945381,
+      "cross_half_max_rho": 0.8769908106549495,
+      "cross_half_positive_fraction": 1.0,
+      "range_test_retest_median_rho": 0.9615319225629912,
+      "drift_test_retest_median_rho": 0.9231622746185852
+    }
+  }
+}
